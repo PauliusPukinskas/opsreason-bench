@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite this project and version."
+title: "OpsReason Bench"
+type: software
+authors:
+  - name: "MB Praepotens"
+version: 0.1.0
+date-released: 2026-12-30
+abstract: "A synthetic benchmark for exact operational reasoning under explicit constraints and missing evidence. AI-assisted implementation and documentation."
+license: MIT

@@ -1,0 +1,33 @@
+{
+  "families": [
+    "transport",
+    "staffing",
+    "schedule",
+    "allocation",
+    "robust",
+    "evidence",
+    "inventory",
+    "routing"
+  ],
+  "sha256": {
+    "dev.gold.jsonl": "21dcbad173a7a3fe0b4726ac7222dbd80456278fa2ba3c2aa2fd9c7fef340975",
+    "dev.prompts.jsonl": "6f7fcf342914ae1c217db5712e2b85d13f50ea79cdba4cd62feece6c14201976",
+    "eval.gold.jsonl": "04dd85ee6269eda7e19ef6e97db0741a24cc08479fdb221db87685e4e6660a1f",
+    "eval.prompts.jsonl": "3e49da73692eba47aaee867648d6123c15f82000e646f57a8902b743aa6581a9"
+  },
+  "splits": {
+    "dev": {
+      "cases": 160,
+      "changed_gold_pairs": 36,
+      "pairs_per_family": 10,
+      "seed": 123
+    },
+    "eval": {
+      "cases": 640,
+      "changed_gold_pairs": 146,
+      "pairs_per_family": 40,
+      "seed": 456
+    }
+  },
+  "version": "0.1.0"
+}

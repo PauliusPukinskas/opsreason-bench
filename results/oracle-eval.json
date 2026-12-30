@@ -1,0 +1,102 @@
+{
+  "by_family": {
+    "allocation": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    },
+    "evidence": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    },
+    "inventory": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    },
+    "robust": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    },
+    "routing": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    },
+    "schedule": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    },
+    "staffing": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    },
+    "transport": {
+      "cases": 80,
+      "decision_accuracy": 1.0,
+      "exact_accuracy": 1.0,
+      "exact_correct": 80,
+      "invalid_submissions": 0,
+      "missing_fields_accuracy": 1.0,
+      "missing_submissions": 0,
+      "value_accuracy": 1.0
+    }
+  },
+  "cases": 640,
+  "changed_gold_pairs": 146,
+  "decision_accuracy": 1.0,
+  "exact_accuracy": 1.0,
+  "exact_correct": 640,
+  "false_abstentions": 0,
+  "insufficient_cases": 44,
+  "insufficient_decision_accuracy": 1.0,
+  "insufficient_exact_accuracy": 1.0,
+  "invalid_submissions": 0,
+  "macro_family_exact_accuracy": 1.0,
+  "missing_fields_accuracy": 1.0,
+  "missing_submissions": 0,
+  "pair_change_detection_accuracy": 1.0,
+  "pair_exact_accuracy": 1.0,
+  "pairs": 320,
+  "valid_submissions": 640,
+  "value_accuracy": 1.0
+}
