@@ -6,5 +6,8 @@ authors:
   - name: "MB Praepotens"
 version: 0.1.0
 date-released: 2026-12-30
+commit: "f6d099d9534b8442cb21bec053630f207a3ad92f"
+repository-code: "https://github.com/PauliusPukinskas/opsreason-bench"
+url: "https://praepotens.com/research/"
 abstract: "A synthetic benchmark for exact operational reasoning under explicit constraints and missing evidence. AI-assisted implementation and documentation."
 license: MIT
