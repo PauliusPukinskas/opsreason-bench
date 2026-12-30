@@ -63,6 +63,8 @@ The always-`none` control scored 82/640 (12.8125% exact). The transparent refere
 
 ## Data and limitations
 
+The public [Hugging Face dataset mirror](https://huggingface.co/datasets/GRyyNz/opsreason-bench) provides separate prompt and reference configurations under CC BY 4.0. Its manifest pins the original v0.1.0 release and records file checksums. The canonical evaluator remains in this repository.
+
 See [DATASET_CARD.md](DATASET_CARD.md) for generation, intended use and limitations. The evaluation split is public, which makes the suite reproducible rather than a secret holdout. The cases are bounded, synthetic and explicitly specified; results do not demonstrate readiness for real business decisions or safety-critical operations. A model can memorize published answers. A serious evaluation should add fresh, privately generated cases, vary problem sizes, report exact model versions and settings, and independently inspect failures.
 
 ## Contributions
